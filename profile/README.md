@@ -1,86 +1,135 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="wordmark-dark.svg">
-  <img src="wordmark.svg" alt="Taifa One" height="64">
-</picture>
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="wordmark-dark.svg"><img src="wordmark.svg" alt="Taifa One" width="320"></picture>
 
-# Taifa One
+  <p><br><strong>Software for the public sector, built in Kenya.</strong></p>
 
-**Software for the public sector, built in Kenya.**
+  <p>
+    <a href="https://taifa.ke">Website</a> &nbsp;·&nbsp;
+    <a href="https://accounts.taifa.go.ke">Sign in</a> &nbsp;·&nbsp;
+    <a href="https://github.com/GovConnectKenya/taifa-mail-sdks">SDKs</a> &nbsp;·&nbsp;
+    <a href="https://github.com/GovConnectKenya/taifa-mail-desktop">Desktop app</a> &nbsp;·&nbsp;
+    <a href="mailto:team@taifa.ke">team@taifa.ke</a>
+  </p>
+</div>
 
-Taifa One is a suite of work tools for Kenyan ministries, counties, agencies
-and public institutions, built and operated by **RCFI**.
+---
 
-## Vision
+<h2 align="center">Vision</h2>
 
-A Kenya where every public institution, from a national ministry to a county
-office, does its daily work on modern digital tools made here at home.
+<p align="center">
+  A Kenya where every public institution, from a national ministry to a county office,<br>
+  does its daily work on modern digital tools made here at home.
+</p>
 
-## What we are building
+<h2 align="center">Products</h2>
 
-Public offices write letters, share files, hold meetings, sign documents and
-answer citizens every day. Taifa One brings that work into one suite that is:
+<p align="center">One suite for the work public offices do every day.</p>
 
-- **Connected:** products that work together instead of separate systems
-- **Accountable:** institutions decide who has access, and to what
-- **Familiar:** the same clear design in every product, in light and dark
-- **Local:** designed around how Kenyan institutions work
+<table align="center">
+  <tr>
+    <td align="center" width="282">
+      <a href="https://mail.taifa.go.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="products/mail-dark.svg"><img src="products/mail.svg" alt="" height="48"></picture></a><br>
+      <a href="https://mail.taifa.go.ke"><strong>Taifa Mail</strong></a><br>
+      <sub>Email on your own domain</sub>
+    </td>
+    <td align="center" width="282">
+      <a href="https://drive.taifa.go.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="products/drive-dark.svg"><img src="products/drive.svg" alt="" height="48"></picture></a><br>
+      <a href="https://drive.taifa.go.ke"><strong>Taifa Drive</strong></a><br>
+      <sub>File storage and sharing</sub>
+    </td>
+    <td align="center" width="282">
+      <a href="https://docs.taifa.go.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="products/docs-dark.svg"><img src="products/docs.svg" alt="" height="48"></picture></a><br>
+      <a href="https://docs.taifa.go.ke"><strong>Taifa Docs</strong></a><br>
+      <sub>Documents</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="282">
+      <a href="https://sheets.taifa.go.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="products/sheets-dark.svg"><img src="products/sheets.svg" alt="" height="48"></picture></a><br>
+      <a href="https://sheets.taifa.go.ke"><strong>Taifa Sheets</strong></a><br>
+      <sub>Spreadsheets</sub>
+    </td>
+    <td align="center" width="282">
+      <a href="https://slides.taifa.go.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="products/slides-dark.svg"><img src="products/slides.svg" alt="" height="48"></picture></a><br>
+      <a href="https://slides.taifa.go.ke"><strong>Taifa Slides</strong></a><br>
+      <sub>Presentations</sub>
+    </td>
+    <td align="center" width="282">
+      <a href="https://forms.taifa.go.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="products/forms-dark.svg"><img src="products/forms.svg" alt="" height="48"></picture></a><br>
+      <a href="https://forms.taifa.go.ke"><strong>Taifa Forms</strong></a><br>
+      <sub>Forms and surveys</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="282">
+      <a href="https://notes.taifa.go.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="products/notes-dark.svg"><img src="products/notes.svg" alt="" height="48"></picture></a><br>
+      <a href="https://notes.taifa.go.ke"><strong>Taifa Notes</strong></a><br>
+      <sub>Notes</sub>
+    </td>
+    <td align="center" width="282">
+      <a href="https://meet.taifa.go.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="products/meet-dark.svg"><img src="products/meet.svg" alt="" height="48"></picture></a><br>
+      <a href="https://meet.taifa.go.ke"><strong>Taifa Meet</strong></a><br>
+      <sub>Video meetings</sub>
+    </td>
+    <td align="center" width="282">
+      <a href="https://chat.taifa.go.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="products/chat-dark.svg"><img src="products/chat.svg" alt="" height="48"></picture></a><br>
+      <a href="https://chat.taifa.go.ke"><strong>Taifa Chat</strong></a><br>
+      <sub>Team messaging</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="282">
+      <a href="https://contacts.taifa.go.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="products/contacts-dark.svg"><img src="products/contacts.svg" alt="" height="48"></picture></a><br>
+      <a href="https://contacts.taifa.go.ke"><strong>Taifa Contacts</strong></a><br>
+      <sub>Address book</sub>
+    </td>
+    <td align="center" width="282">
+      <a href="https://sign.taifa.go.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="products/sign-dark.svg"><img src="products/sign.svg" alt="" height="48"></picture></a><br>
+      <a href="https://sign.taifa.go.ke"><strong>Taifa Sign</strong></a><br>
+      <sub>Document signing</sub>
+    </td>
+    <td align="center" width="282">
+      <a href="https://support.taifa.go.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="products/support-dark.svg"><img src="products/support.svg" alt="" height="48"></picture></a><br>
+      <a href="https://support.taifa.go.ke"><strong>Taifa Support</strong></a><br>
+      <sub>Shared support desk</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="282">
+      <a href="https://ai.taifa.go.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="products/ai-dark.svg"><img src="products/ai.svg" alt="" height="48"></picture></a><br>
+      <a href="https://ai.taifa.go.ke"><strong>Taifa AI</strong></a><br>
+      <sub>AI assistant</sub>
+    </td>
+    <td align="center" width="282">
+      <a href="https://vpn.taifa.go.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="products/vpn-dark.svg"><img src="products/vpn.svg" alt="" height="48"></picture></a><br>
+      <a href="https://vpn.taifa.go.ke"><strong>Taifa VPN</strong></a><br>
+      <sub>Private network access</sub>
+    </td>
+    <td align="center" width="282">
+      <a href="https://accounts.taifa.go.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="products/one-dark.svg"><img src="products/one.svg" alt="" height="48"></picture></a><br>
+      <a href="https://accounts.taifa.go.ke"><strong>Taifa One</strong></a><br>
+      <sub>Accounts and organisations</sub>
+    </td>
+  </tr>
+</table>
 
-## Products
+<h2 align="center">Languages</h2>
 
-| Product | What it is for |
-| --- | --- |
-| [Taifa Mail](https://mail.taifa.go.ke) | Email on an institution's own domain |
-| [Taifa Drive](https://drive.taifa.go.ke) | File storage and sharing |
-| [Taifa Docs](https://docs.taifa.go.ke) | Documents |
-| [Taifa Sheets](https://sheets.taifa.go.ke) | Spreadsheets |
-| [Taifa Slides](https://slides.taifa.go.ke) | Presentations |
-| [Taifa Forms](https://forms.taifa.go.ke) | Forms and surveys |
-| [Taifa Notes](https://notes.taifa.go.ke) | Notes |
-| [Taifa Meet](https://meet.taifa.go.ke) | Video meetings |
-| [Taifa Chat](https://chat.taifa.go.ke) | Team messaging |
-| [Taifa Contacts](https://contacts.taifa.go.ke) | Address book |
-| [Taifa Sign](https://sign.taifa.go.ke) | Document signing |
-| [Taifa Support](https://support.taifa.go.ke) | Shared support desk |
-| [Taifa AI](https://ai.taifa.go.ke) | AI assistant |
-| [Taifa VPN](https://vpn.taifa.go.ke) | Private network access |
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="stack/languages-dark.svg"><img src="stack/languages-light.svg" alt="Python, Go, TypeScript, JavaScript, Svelte, Swift, HTML, CSS, Java, C#, Rust, Ruby and PHP" width="723"></picture>
+</p>
 
-## Languages
+<p align="center">
+  Python and Go run our services. TypeScript and Svelte build our web apps.<br>
+  Our Taifa Mail SDKs cover nine languages.
+</p>
 
-| | Language | Where we use it |
-| --- | --- | --- |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/python.svg"><img src="icons/latte/python.svg" alt="" width="20" height="20"></picture> | **Python** | Most backend services, with FastAPI |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/go.svg"><img src="icons/latte/go.svg" alt="" width="20" height="20"></picture> | **Go** | Correspondence, DNS and other services |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/typescript.svg"><img src="icons/latte/typescript.svg" alt="" width="20" height="20"></picture> | **TypeScript** | Web apps, the mobile app and shared packages |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/svelte.svg"><img src="icons/latte/svelte.svg" alt="" width="20" height="20"></picture> | **Svelte** | The interface of nearly every product |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/javascript.svg"><img src="icons/latte/javascript.svg" alt="" width="20" height="20"></picture> | **JavaScript** | Desktop app, tooling and tests |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/swift.svg"><img src="icons/latte/swift.svg" alt="" width="20" height="20"></picture> | **Swift** | Taifa VPN for iPhone and the Swift SDK |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/database.svg"><img src="icons/latte/database.svg" alt="" width="20" height="20"></picture> | **SQL** | PostgreSQL schemas and migrations |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/html.svg"><img src="icons/latte/html.svg" alt="" width="20" height="20"></picture> | **HTML** | Pages, email and printed reports |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/css.svg"><img src="icons/latte/css.svg" alt="" width="20" height="20"></picture> | **CSS** | The shared Taifa One design system |
+<h2 align="center">Stack</h2>
 
-## Stack
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="stack/tools-dark.svg"><img src="stack/tools-light.svg" alt="FastAPI, Tailwind CSS, Vite, Next.js, React, Electron, Node.js, PostgreSQL, Redis, Docker, Linux, Git and GitHub" width="723"></picture>
+</p>
 
-| Area | Tools |
-| --- | --- |
-| Web | SvelteKit, Tailwind CSS |
-| Services | FastAPI, Go |
-| Data | PostgreSQL, Redis |
-| Mobile | React Native, Swift |
-| Desktop | Electron |
-| Meetings | LiveKit |
-| Hosting | Docker, Caddy |
+---
 
-## For developers
-
-Send email from your own software with the
-[Taifa Mail SDKs](https://github.com/GovConnectKenya/taifa-mail-sdks), available for:
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/typescript.svg"><img src="icons/latte/typescript.svg" alt="" width="20" height="20"></picture> TypeScript &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/python.svg"><img src="icons/latte/python.svg" alt="" width="20" height="20"></picture> Python &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/csharp.svg"><img src="icons/latte/csharp.svg" alt="" width="20" height="20"></picture> .NET &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/java.svg"><img src="icons/latte/java.svg" alt="" width="20" height="20"></picture> Java &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/rust.svg"><img src="icons/latte/rust.svg" alt="" width="20" height="20"></picture> Rust &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/ruby.svg"><img src="icons/latte/ruby.svg" alt="" width="20" height="20"></picture> Ruby &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/php.svg"><img src="icons/latte/php.svg" alt="" width="20" height="20"></picture> PHP &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/swift.svg"><img src="icons/latte/swift.svg" alt="" width="20" height="20"></picture> Swift &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mocha/go.svg"><img src="icons/latte/go.svg" alt="" width="20" height="20"></picture> Go
-
-The [Taifa Mail desktop app](https://github.com/GovConnectKenya/taifa-mail-desktop) is public too.
-
-## Contact
-
-[taifa.ke](https://taifa.ke) or [team@taifa.ke](mailto:team@taifa.ke)
-
-<sub>Technology icons by [Catppuccin](https://github.com/catppuccin/vscode-icons), MIT licence.</sub>
+<p align="center"><sub>Taifa One is built and operated by RCFI, Kenya.</sub></p>
