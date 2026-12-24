@@ -1,31 +1,40 @@
-# GovConnect Kenya
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="wordmark-dark.svg">
+  <img src="wordmark.svg" alt="Taifa One" height="64">
+</picture>
+
+# Taifa One
 
 **Software for the public sector, built in Kenya.**
 
-GovConnect Kenya is the engineering organization of **RCFI**, building digital
-infrastructure for Kenyan government ministries, counties, state departments
-and agencies (MDAs), and public institutions.
+Taifa One is a suite of work tools for Kenyan ministries, counties, agencies
+and public institutions, built and operated by **RCFI**. One Taifa One account
+signs people in across the suite.
 
 ## Products
 
-### Taifa Mail
+| Product | What it is for |
+| --- | --- |
+| [Taifa Mail](https://mail.taifa.go.ke) | Email on an institution's own domain |
+| [Taifa Drive](https://drive.taifa.go.ke) | File storage and sharing |
+| [Taifa Docs](https://docs.taifa.go.ke) | Documents |
+| [Taifa Sheets](https://sheets.taifa.go.ke) | Spreadsheets |
+| [Taifa Slides](https://slides.taifa.go.ke) | Presentations |
+| [Taifa Forms](https://forms.taifa.go.ke) | Forms and surveys |
+| [Taifa Notes](https://notes.taifa.go.ke) | Notes |
+| [Taifa Meet](https://meet.taifa.go.ke) | Video meetings |
+| [Taifa Chat](https://chat.taifa.go.ke) | Team messaging |
+| [Taifa Contacts](https://contacts.taifa.go.ke) | Address book |
+| [Taifa Sign](https://sign.taifa.go.ke) | Document signing |
+| [Taifa Support](https://support.taifa.go.ke) | Shared support desk |
+| [Taifa AI](https://ai.taifa.go.ke) | AI assistant |
+| [Taifa VPN](https://vpn.taifa.go.ke) | Private network access |
 
-Official email for government. Ministries, counties and agencies send notices,
-circulars, service confirmations and citizen newsletters from their own
-domains, with SPF, DKIM and DMARC on every send.
+## For developers
 
-- **Platform:** [govconnect.ke](https://govconnect.ke)
-- **Application:** [taifa-mail](https://github.com/GovConnectKenya/taifa-mail)
-- **Client SDKs:** [taifa-mail-sdks](https://github.com/GovConnectKenya/taifa-mail-sdks)
-  (TypeScript, Python, .NET, Java, Rust, Ruby, PHP, Swift, Go)
-
-More government projects are on the way.
+- [Taifa Mail SDKs](https://github.com/GovConnectKenya/taifa-mail-sdks): TypeScript, Python, .NET, Java, Rust, Ruby, PHP, Swift and Go
+- [Taifa Mail for desktop](https://github.com/GovConnectKenya/taifa-mail-desktop)
 
 ## Contact
 
-For enquiries about Taifa Mail or working with RCFI, reach out via
-[govconnect.ke](https://govconnect.ke).
-
----
-
-<sub>Owned and operated by RCFI · Kenya</sub>
+[taifa.ke](https://taifa.ke) or [team@taifa.ke](mailto:team@taifa.ke)
