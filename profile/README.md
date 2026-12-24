@@ -28,85 +28,85 @@
 <table align="center">
   <tr>
     <td align="center" width="282">
-      <a href="https://mail.taifa.go.ke"><img src="products/mail.svg#gh-light-mode-only" alt="" height="48"><img src="products/mail-dark.svg#gh-dark-mode-only" alt="" height="48"></a><br>
+      <img src="products/mail.svg#gh-light-mode-only" alt="Taifa Mail" height="48"><img src="products/mail-dark.svg#gh-dark-mode-only" alt="Taifa Mail" height="48"><br>
       <a href="https://mail.taifa.go.ke"><strong>Taifa Mail</strong></a><br>
       <sub>Email on your own domain</sub>
     </td>
     <td align="center" width="282">
-      <a href="https://drive.taifa.go.ke"><img src="products/drive.svg#gh-light-mode-only" alt="" height="48"><img src="products/drive-dark.svg#gh-dark-mode-only" alt="" height="48"></a><br>
+      <img src="products/drive.svg#gh-light-mode-only" alt="Taifa Drive" height="48"><img src="products/drive-dark.svg#gh-dark-mode-only" alt="Taifa Drive" height="48"><br>
       <a href="https://drive.taifa.go.ke"><strong>Taifa Drive</strong></a><br>
       <sub>File storage and sharing</sub>
     </td>
     <td align="center" width="282">
-      <a href="https://docs.taifa.go.ke"><img src="products/docs.svg#gh-light-mode-only" alt="" height="48"><img src="products/docs-dark.svg#gh-dark-mode-only" alt="" height="48"></a><br>
+      <img src="products/docs.svg#gh-light-mode-only" alt="Taifa Docs" height="48"><img src="products/docs-dark.svg#gh-dark-mode-only" alt="Taifa Docs" height="48"><br>
       <a href="https://docs.taifa.go.ke"><strong>Taifa Docs</strong></a><br>
       <sub>Documents</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="282">
-      <a href="https://sheets.taifa.go.ke"><img src="products/sheets.svg#gh-light-mode-only" alt="" height="48"><img src="products/sheets-dark.svg#gh-dark-mode-only" alt="" height="48"></a><br>
+      <img src="products/sheets.svg#gh-light-mode-only" alt="Taifa Sheets" height="48"><img src="products/sheets-dark.svg#gh-dark-mode-only" alt="Taifa Sheets" height="48"><br>
       <a href="https://sheets.taifa.go.ke"><strong>Taifa Sheets</strong></a><br>
       <sub>Spreadsheets</sub>
     </td>
     <td align="center" width="282">
-      <a href="https://slides.taifa.go.ke"><img src="products/slides.svg#gh-light-mode-only" alt="" height="48"><img src="products/slides-dark.svg#gh-dark-mode-only" alt="" height="48"></a><br>
+      <img src="products/slides.svg#gh-light-mode-only" alt="Taifa Slides" height="48"><img src="products/slides-dark.svg#gh-dark-mode-only" alt="Taifa Slides" height="48"><br>
       <a href="https://slides.taifa.go.ke"><strong>Taifa Slides</strong></a><br>
       <sub>Presentations</sub>
     </td>
     <td align="center" width="282">
-      <a href="https://forms.taifa.go.ke"><img src="products/forms.svg#gh-light-mode-only" alt="" height="48"><img src="products/forms-dark.svg#gh-dark-mode-only" alt="" height="48"></a><br>
+      <img src="products/forms.svg#gh-light-mode-only" alt="Taifa Forms" height="48"><img src="products/forms-dark.svg#gh-dark-mode-only" alt="Taifa Forms" height="48"><br>
       <a href="https://forms.taifa.go.ke"><strong>Taifa Forms</strong></a><br>
       <sub>Forms and surveys</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="282">
-      <a href="https://notes.taifa.go.ke"><img src="products/notes.svg#gh-light-mode-only" alt="" height="48"><img src="products/notes-dark.svg#gh-dark-mode-only" alt="" height="48"></a><br>
+      <img src="products/notes.svg#gh-light-mode-only" alt="Taifa Notes" height="48"><img src="products/notes-dark.svg#gh-dark-mode-only" alt="Taifa Notes" height="48"><br>
       <a href="https://notes.taifa.go.ke"><strong>Taifa Notes</strong></a><br>
       <sub>Notes</sub>
     </td>
     <td align="center" width="282">
-      <a href="https://meet.taifa.go.ke"><img src="products/meet.svg#gh-light-mode-only" alt="" height="48"><img src="products/meet-dark.svg#gh-dark-mode-only" alt="" height="48"></a><br>
+      <img src="products/meet.svg#gh-light-mode-only" alt="Taifa Meet" height="48"><img src="products/meet-dark.svg#gh-dark-mode-only" alt="Taifa Meet" height="48"><br>
       <a href="https://meet.taifa.go.ke"><strong>Taifa Meet</strong></a><br>
       <sub>Video meetings</sub>
     </td>
     <td align="center" width="282">
-      <a href="https://chat.taifa.go.ke"><img src="products/chat.svg#gh-light-mode-only" alt="" height="48"><img src="products/chat-dark.svg#gh-dark-mode-only" alt="" height="48"></a><br>
+      <img src="products/chat.svg#gh-light-mode-only" alt="Taifa Chat" height="48"><img src="products/chat-dark.svg#gh-dark-mode-only" alt="Taifa Chat" height="48"><br>
       <a href="https://chat.taifa.go.ke"><strong>Taifa Chat</strong></a><br>
       <sub>Team messaging</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="282">
-      <a href="https://contacts.taifa.go.ke"><img src="products/contacts.svg#gh-light-mode-only" alt="" height="48"><img src="products/contacts-dark.svg#gh-dark-mode-only" alt="" height="48"></a><br>
+      <img src="products/contacts.svg#gh-light-mode-only" alt="Taifa Contacts" height="48"><img src="products/contacts-dark.svg#gh-dark-mode-only" alt="Taifa Contacts" height="48"><br>
       <a href="https://contacts.taifa.go.ke"><strong>Taifa Contacts</strong></a><br>
       <sub>Address book</sub>
     </td>
     <td align="center" width="282">
-      <a href="https://sign.taifa.go.ke"><img src="products/sign.svg#gh-light-mode-only" alt="" height="48"><img src="products/sign-dark.svg#gh-dark-mode-only" alt="" height="48"></a><br>
+      <img src="products/sign.svg#gh-light-mode-only" alt="Taifa Sign" height="48"><img src="products/sign-dark.svg#gh-dark-mode-only" alt="Taifa Sign" height="48"><br>
       <a href="https://sign.taifa.go.ke"><strong>Taifa Sign</strong></a><br>
       <sub>Document signing</sub>
     </td>
     <td align="center" width="282">
-      <a href="https://support.taifa.go.ke"><img src="products/support.svg#gh-light-mode-only" alt="" height="48"><img src="products/support-dark.svg#gh-dark-mode-only" alt="" height="48"></a><br>
+      <img src="products/support.svg#gh-light-mode-only" alt="Taifa Support" height="48"><img src="products/support-dark.svg#gh-dark-mode-only" alt="Taifa Support" height="48"><br>
       <a href="https://support.taifa.go.ke"><strong>Taifa Support</strong></a><br>
       <sub>Shared support desk</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="282">
-      <a href="https://ai.taifa.go.ke"><img src="products/ai.svg#gh-light-mode-only" alt="" height="48"><img src="products/ai-dark.svg#gh-dark-mode-only" alt="" height="48"></a><br>
+      <img src="products/ai.svg#gh-light-mode-only" alt="Taifa AI" height="48"><img src="products/ai-dark.svg#gh-dark-mode-only" alt="Taifa AI" height="48"><br>
       <a href="https://ai.taifa.go.ke"><strong>Taifa AI</strong></a><br>
       <sub>AI assistant</sub>
     </td>
     <td align="center" width="282">
-      <a href="https://vpn.taifa.go.ke"><img src="products/vpn.svg#gh-light-mode-only" alt="" height="48"><img src="products/vpn-dark.svg#gh-dark-mode-only" alt="" height="48"></a><br>
+      <img src="products/vpn.svg#gh-light-mode-only" alt="Taifa VPN" height="48"><img src="products/vpn-dark.svg#gh-dark-mode-only" alt="Taifa VPN" height="48"><br>
       <a href="https://vpn.taifa.go.ke"><strong>Taifa VPN</strong></a><br>
       <sub>Private network access</sub>
     </td>
     <td align="center" width="282">
-      <a href="https://accounts.taifa.go.ke"><img src="products/one.svg#gh-light-mode-only" alt="" height="48"><img src="products/one-dark.svg#gh-dark-mode-only" alt="" height="48"></a><br>
+      <img src="products/one.svg#gh-light-mode-only" alt="Taifa One" height="48"><img src="products/one-dark.svg#gh-dark-mode-only" alt="Taifa One" height="48"><br>
       <a href="https://accounts.taifa.go.ke"><strong>Taifa One</strong></a><br>
       <sub>Accounts and organisations</sub>
     </td>
