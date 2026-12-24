@@ -8,8 +8,7 @@
 **Software for the public sector, built in Kenya.**
 
 Taifa One is a suite of work tools for Kenyan ministries, counties, agencies
-and public institutions, built and operated by **RCFI**. One Taifa One account
-signs people in across the suite.
+and public institutions, built and operated by **RCFI**.
 
 ## Products
 
